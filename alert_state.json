@@ -5,8 +5,8 @@
       "stoplos": 38400.0,
       "trailing_pct": 10.0
     },
-    "last_price": 27700,
-    "last_checked": "2026-11-16 14:32:12",
+    "last_price": 31800,
+    "last_checked": "2026-12-04 09:22:36",
     "fired": [
       "stoplos",
       "trailing"
@@ -32,10 +32,9 @@
       "stoplos": 200000.0,
       "trailing_pct": 10.0
     },
-    "last_price": 195900,
-    "last_checked": "2026-11-16 14:32:12",
+    "last_price": 205500,
+    "last_checked": "2026-12-04 09:22:36",
     "fired": [
-      "stoplos",
       "trailing"
     ],
     "high_since_buy": 375500
@@ -60,8 +59,8 @@
       "stoplos": 1800000.0,
       "trailing_pct": 10.0
     },
-    "last_price": 1126000,
-    "last_checked": "2026-11-16 14:32:12",
+    "last_price": 1392000,
+    "last_checked": "2026-12-04 09:22:36",
     "fired": [
       "stoplos",
       "trailing"
@@ -74,8 +73,8 @@
       "stoplos": 0.0,
       "trailing_pct": 0.0
     },
-    "last_price": 10900,
-    "last_checked": "2026-11-16 14:32:12"
+    "last_price": 12287,
+    "last_checked": "2026-12-04 09:22:36"
   },
   "SOL조선TOP3플러스": {
     "_alert_cfg": {
@@ -83,7 +82,7 @@
       "stoplos": 0.0,
       "trailing_pct": 0.0
     },
-    "last_price": 18280,
-    "last_checked": "2026-11-16 14:32:12"
+    "last_price": 18635,
+    "last_checked": "2026-12-04 09:22:36"
   }
 }
